@@ -1,0 +1,12 @@
+{
+  "name": "company-ai-chat-widget",
+  "version": "1.0.0",
+  "description": "Embeddable AI chat widget",
+  "main": "dist/chat-widget.js",
+  "scripts": {
+    "build": "esbuild src/widget.js --bundle --minify --outfile=dist/chat-widget.js"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

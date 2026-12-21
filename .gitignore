@@ -1,0 +1,78 @@
+
+# =====================================
+# Python
+# =====================================
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# =====================================
+# Environment and secrets
+# =====================================
+.env
+.env.*
+!.env.example
+
+# =====================================
+# Node.js
+# =====================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =====================================
+# Build and temporary files
+# =====================================
+build/
+.cache/
+temp/
+tmp/
+*.log
+
+# =====================================
+# IDE and OS
+# =====================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================================
+# Python databases
+# =====================================
+*.sqlite
+*.sqlite3
+*.db
+
+# =====================================
+# AI models and datasets
+# =====================================
+models/
+checkpoints/
+*.gguf
+*.safetensors
+*.onnx
+*.pth
+*.pt
+
+# =====================================
+# Test and coverage
+# =====================================
+.tox/
+.nox/
+htmlcov/
+
